@@ -55,3 +55,10 @@ details p { margin-top: 8px; }
 .years { width: 100px; flex-shrink: 0; color: #5a6663; }
 .entry p { margin: 0; }
 .cv { width: 100%; height: 85vh; border: 1px solid #ddd; }
+
+/* Research page: years on the left */
+h2          { color: var(--accent); margin: 28px 0 14px; padding-bottom: 5px; border-bottom: 1px solid #cfdeda; }
+h2:first-child { margin-top: 12px; }
+.year       { width: 60px; flex-shrink: 0; font-size: 18px; line-height: 1.2; color: var(--accent); }
+.text       { align-self: flex-start; }
+.buttons > a, summary { background: white; border-color: #cfdeda; }
