@@ -5,7 +5,7 @@
 
 body { margin: 0; font-family: Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.4; color: #222; }
 a    { color: var(--accent); }
-hr   { border: 0; border-top: 1px solid #ddd; margin: 20px 0; }
+hr   { border: 0; border-top: 1px solid #ddd; margin: 5px 0; }
 
 /* Header: stays at the top while you scroll */
 header    { position: sticky; top: 0; z-index: 1; background: var(--pale); border-bottom: 1px solid #dde5e2; }
