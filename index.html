@@ -3,61 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Santiago Gómez</title>
-<style>
-  :root { --accent: #14493f; }
-
-  body   { margin: 0; font-family: Roboto, Helvetica, Arial, sans-serif; font-weight: 300; line-height: 1.5; }
-  header { background: darkslateblue; color: white; padding: 40px; }
-  main   { max-width: 850px; padding: 40px; }
-  a      { color: var(--accent); text-decoration: none; }
-  hr     { border: 0; border-top: 1px solid #ccc; margin: 40px 0; }
-
-  /* One paper: image on the left, text on the right */
-  .paper { display: flex; gap: 35px; margin-bottom: 50px; }
-  .left  { width: 110px; flex-shrink: 0; }
-  .left img { width: 100%; border-radius: 5px; box-shadow: 0 2px 6px #bbb; }
-  .badge { color: white; font-weight: bold; text-align: center; border-radius: 5px; margin-bottom: 3px; }
-
-  /* Buttons under each paper */
-  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
-  .buttons > a, summary { border: 1px solid var(--accent); border-radius: 2px; color: var(--accent);
-                          padding: 1px 10px; font-size: 13px; }
-  summary { list-style: none; width: fit-content; cursor: pointer; }
-  details[open] { flex-basis: 100%; }
-</style>
+<title>About | Santiago Gómez</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <h1>Santiago Gómez</h1>
-  <p>Postdoctoral researcher, Vrije Universiteit Amsterdam</p>
+  <div class="inside">
+    <div>
+      <h1>Santiago Gómez</h1>
+      <p>Postdoctoral researcher, Vrije Universiteit Amsterdam</p>
+    </div>
+    <nav>
+      <a href="index.html" class="here">About</a>
+      <a href="cv.html">Curriculum Vitae</a>
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
+    </nav>
+  </div>
+  <div id="bar"></div>
 </header>
 
 <main>
-  <h2>Peer-Reviewed Publications</h2>
+  <h2>About</h2>
 
-  <!-- PAPER: copy from here... -->
-  <div class="paper">
-    <div class="left">
-      <div class="badge" style="background: darkslateblue;">JSSAM</div>
-      <img src="pub_img/jssam_14_3cover.jpeg" alt="JSSAM cover">
-    </div>
+  <div class="about">
     <div>
-      Quantifying Selection Bias in Flash Estimates Derived from Cumulative Non-probability Samples<br>
-      <i>Santiago Gómez-Echeverry</i>, Arnout van Delden, Ton de Waal, and Dimitris Pavlopoulos<br>
-      <i>Journal of Survey Statistics and Methodology, 14</i>(3), 818–843, 2026
-      <div class="buttons">
-        <a href="https://doi.org/10.1234/abcd.5678">DOI</a>
-        <details>
-          <summary>ABS</summary>
-          <p>Paste the abstract here.</p>
-        </details>
-      </div>
+      <p>I am a postdoctoral researcher at Vrije Universiteit Amsterdam. Write two or three sentences here about what you work on and why it matters.</p>
+      <p>Add a second paragraph about your background or current projects.</p>
+      <p>
+        <a href="mailto:you@example.org">Email</a>,
+        <a href="https://scholar.google.com/">Google Scholar</a>,
+        <a href="https://orcid.org/">ORCID</a>
+      </p>
     </div>
+    <!-- To add a photo: upload photo.jpg and paste this line below:
+    <img class="photo" src="photo.jpg" alt="Santiago Gómez"> -->
   </div>
-  <!-- ...to here, and paste below for the next paper -->
-
 </main>
+
+<script src="bar.js"></script>
 </body>
 </html>
