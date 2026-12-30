@@ -19,7 +19,7 @@ nav a:hover { color: var(--accent); }
 nav a.here  { color: var(--accent); border-color: var(--accent); }
 
 /* Header text and page content share the same centered column */
-.inside, main { max-width: 800px; margin: 0 auto; padding: 10px 20px; }
+.inside, main { max-width: 1100px; margin: 0 auto; padding: 10px 20px; }
 
 .inside { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 30px; }
 
