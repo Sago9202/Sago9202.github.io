@@ -50,7 +50,7 @@ details p { margin-top: 8px; }
 .about p { margin: 0 0 12px; }
 .photo { width: 160px; align-self: flex-start; border-radius: 2px; }
 
-/* CV and Teaching: years on the left, text on the right */
+/* CV */
 .entry { display: flex; gap: 18px; margin-bottom: 12px; }
 .years { width: 100px; flex-shrink: 0; color: #5a6663; }
 .entry p { margin: 0; }
@@ -62,3 +62,15 @@ h2:first-child { margin-top: 12px; }
 .year       { width: 60px; flex-shrink: 0; font-size: 18px; line-height: 1.2; color: var(--accent); }
 .text       { align-self: flex-start; }
 .buttons > a, summary { background: white; border-color: #cfdeda; }
+
+/* Teaching page */
+.intro        { max-width: 620px; margin: 0 0 18px; }
+.course       { display: grid; grid-template-columns: 85px 1fr 125px 205px; gap: 0 14px; align-items: baseline; padding: 5px 0; }
+.course b     { font-size: 15px; }
+.course span  { font-size: 14px; color: #5a6663; }
+.course .when { color: var(--accent); }
+
+@media (max-width: 700px) {
+  .course       { grid-template-columns: 85px 1fr; padding: 7px 0; }
+  .course span:not(.when) { grid-column: 2; }
+}
