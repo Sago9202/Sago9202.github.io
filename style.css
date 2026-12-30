@@ -64,7 +64,7 @@ h2:first-child { margin-top: 12px; }
 .buttons > a, summary { background: white; border-color: #cfdeda; }
 
 /* Teaching page */
-.intro        { max-width: 620px; margin: 0 0 18px; }
+.intro        { margin: 0 0 18px; }
 .course       { display: grid; grid-template-columns: 85px 1fr 125px 205px; gap: 0 14px; align-items: baseline; padding: 5px 0; }
 .course b     { font-size: 15px; }
 .course span  { font-size: 14px; color: #5a6663; }
