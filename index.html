@@ -3,29 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name</title>
+<title>Santiago Gómez</title>
 <style>
-  body   { margin: 0; font-family: Georgia, serif; }
+  /* Color of links and buttons: change it here only */
+  :root { --accent: #b509ac; }
+
+  body   { margin: 0; font-family: Roboto, Helvetica, Arial, sans-serif; font-weight: 300; line-height: 1.5; }
   header { background: darkslateblue; color: white; padding: 40px; }
   main   { max-width: 800px; padding: 40px; }
-  .paper { display: flex; gap: 20px; margin-bottom: 30px; }
-  .paper img { width: 100px; align-self: flex-start; }
+  a      { color: var(--accent); text-decoration: none; }
+  hr     { border: 0; border-top: 1px solid #ccc; margin: 40px 0; }
+
+  /* One paper: image on the left, text on the right */
+  .paper { display: flex; gap: 35px; margin-bottom: 50px; }
+  .left  { width: 155px; flex-shrink: 0; }
+  .left img { width: 100%; border-radius: 5px; box-shadow: 0 2px 6px #bbb; }
+  .badge { color: white; font-weight: bold; text-align: center; border-radius: 5px; margin-bottom: 3px; }
+
+  /* Buttons under each paper */
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+  .buttons > a, summary { border: 1px solid var(--accent); border-radius: 2px; color: var(--accent);
+                          padding: 1px 10px; font-size: 13px; }
+  summary { list-style: none; width: fit-content; cursor: pointer; }
+  details[open] { flex-basis: 100%; }
 </style>
 </head>
 <body>
 
 <header>
   <h1>Santiago Gómez</h1>
-  <p>Postdoctoral researcher, Vrije Universiteit Amsterdam </p>
+  <p>Postdoctoral researcher, Vrije Universiteit Amsterdam</p>
 </header>
 
 <main>
-  <h2>Publications</h2>
+  <h2>Peer-Reviewed Publications</h2>
 
+  <!-- PAPER: copy from here... -->
   <div class="paper">
-    <img src="pub_img/jssam_14_3cover.jpeg" alt="JSSAM">
-    <a href="https://doi.org/10.1234/abcd.5678"><p> Santiago Gómez-Echeverry, Arnout van Delden, Ton de Waal & Dimitris Pavlopoulos. <b> Quantifying Selection Bias in Flass Estimates derived from Cumulative Non-probability Samples.</b> <i>Journal of Survey Statistics and Methodology, 14</i>(3), 818-843 (2026).</p>
+    <div class="left">
+      <div class="badge" style="background: darkslateblue;">JSSAM</div>
+      <img src="pub_img/jssam_14_3cover.jpeg" alt="JSSAM cover">
+    </div>
+    <div>
+      Quantifying Selection Bias in Flash Estimates Derived from Cumulative Non-probability Samples<br>
+      <i>Santiago Gómez-Echeverry</i>, Arnout van Delden, Ton de Waal, and Dimitris Pavlopoulos<br>
+      <i>Journal of Survey Statistics and Methodology, 14</i>(3), 818–843, 2026
+      <div class="buttons">
+        <a href="https://doi.org/10.1234/abcd.5678">DOI</a>
+        <details>
+          <summary>ABS</summary>
+          <p>Paste the abstract here.</p>
+        </details>
+      </div>
+    </div>
   </div>
+  <!-- ...to here, and paste below for the next paper -->
 
 </main>
 </body>
